@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House of Brene | She Has Opinions</title>
+    <meta name="description" content="House of Brene. A royal decree of taste, judgment, and unbothered elegance. Coming soon.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Libre+Baskerville:ital@0;1&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👑</text></svg>">
+</head>
+<body>
+    <div class="grain"></div>
+    
+    <header>
+        <nav>
+            <div class="logo">HOUSE OF BRENE</div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="crown">&#x1F451;</div>
+            <h1>House of Br<span class="accent">e</span>n<span class="accent">e</span></h1>
+            <p class="tagline">She has opinions. You weren't asked.</p>
+            <div class="divider">
+                <span class="divider-ornament">&mdash;&mdash;&mdash; &#x2726; &mdash;&mdash;&mdash;</span>
+            </div>
+            <p class="subtitle">A royal decree of taste, judgment,<br>and unbothered elegance.</p>
+        </section>
+
+        <section class="coming-soon">
+            <p class="announcement">The House opens soon.</p>
+            <p class="subtext">Leave your email if you wish to be considered.</p>
+            <form class="signup-form" onsubmit="handleSubmit(event)">
+                <input type="email" placeholder="your@email.com" required aria-label="Email address">
+                <button type="submit">Request Entry</button>
+            </form>
+            <p class="disclaimer">Brene will review your application personally.<br>Don't hold your breath. She's napping.</p>
+        </section>
+
+        <section class="quotes">
+            <blockquote>
+                <p>&ldquo;I've seen better.&rdquo;</p>
+                <cite>&mdash; Brene, on everything</cite>
+            </blockquote>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p class="footer-brand">HOUSE OF BRENE &copy; 2026</p>
+            <p class="footer-tagline">Reigning supreme since her first nap.</p>
+        </div>
+    </footer>
+
+    <script>
+        function handleSubmit(e) {
+            e.preventDefault();
+            const form = e.target;
+            const button = form.querySelector('button');
+            const input = form.querySelector('input');
+            button.textContent = 'Noted.';
+            button.style.background = '#2d2418';
+            input.value = '';
+            setTimeout(() => {
+                button.textContent = 'Request Entry';
+                button.style.background = '';
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
